@@ -1,95 +1,94 @@
 
-<!-- ================================================= -->
-<!-- JANANI SANKARAN | PROFESSIONAL GITHUB PROFILE      -->
-<!-- THEME: MIDNIGHT NAVY + ELECTRIC BLUE               -->
-<!-- ================================================= -->
+<!-- ===================================================== -->
+<!-- JANANI SANKARAN | GITHUB PROFILE                      -->
+<!-- THEME: MIDNIGHT NAVY + ELECTRIC BLUE                   -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050D1A,45:0B1F3A,100:1264AB&height=200&section=header&text=JANANI%20SANKARAN&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=BIOTECHNOLOGY%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%7C%20DATA%20SCIENCE&descSize=14&descAlignY=65&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020817,40:0B1F3A,75:1255A4,100:168BFF&height=230&section=header&text=JANANI%20SANKARAN&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20DATA%20SCIENCE%20%7C%20COMPUTATIONAL%20INNOVATION&descSize=15&descAlignY=60&animation=fadeIn"/>
 
 <br/>
 
-### Bridging Life Sciences with Intelligent Technologies.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=4DA6FF&center=true&vCenter=true&width=750&lines=Exploring+Artificial+Intelligence;Discovering+the+Power+of+Data+Science;Interested+in+Computational+Careers;Turning+Ideas+into+Intelligent+Solutions" />
 
-<a href="https://github.com/janani-bt">
-<img src="https://img.shields.io/badge/GITHUB-0B1F3A?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LINKEDIN-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=4DA6FF"/>
-</a>
+<br/>
+
+<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-071A33?style=for-the-badge&logoColor=4DA6FF"/>
+<img src="https://img.shields.io/badge/DATA_SCIENCE-071A33?style=for-the-badge&logoColor=4DA6FF"/>
+<img src="https://img.shields.io/badge/COMPUTATIONAL_INNOVATION-071A33?style=for-the-badge&logoColor=4DA6FF"/>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=4DA6FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Discovering+the+Power+of+Data+Science;Connecting+Biology+with+Computational+Thinking;Building+Ideas+for+Smarter+Healthcare" alt="Typing introduction"/>
+*"Driven by Curiosity. Powered by Intelligence. Focused on Impact."*
 
 </div>
 
 ---
 
-<h2 align="center">01 &nbsp; WHO I AM</h2>
+<div align="center">
 
-I am a **Biotechnology undergraduate** driven by curiosity about how Artificial Intelligence and Data Science can transform the way we understand biological systems and solve healthcare challenges.
+## ◈ ABOUT ME
 
-I am particularly interested in the intersection of **Life Sciences, Computational Biology, and Intelligent Data-Driven Technologies**.
+</div>
 
-I believe the future of scientific innovation lies in combining biological understanding with computational intelligence.
+I am a Biotechnology undergraduate passionate about exploring the possibilities of **Artificial Intelligence, Data Science, and Computational Technologies**.
 
-My journey is focused on exploring, experimenting, and creating meaningful solutions that connect science with technology.
+My interests lie in understanding how intelligent algorithms, computational approaches, and data-driven methodologies can transform healthcare and solve complex real-world challenges.
+
+I aspire to build a career in computational domains by combining my biotechnology foundation with analytical thinking and emerging technologies.
 
 ---
 
-<h2 align="center">02 &nbsp; AREAS OF EXPLORATION</h2>
-
 <div align="center">
+
+## ◈ AREAS OF INTEREST
 
 <table>
 <tr>
-<td align="center" width="50%">
-
-### ◈ ARTIFICIAL INTELLIGENCE
-
-Exploring intelligent systems and AI-driven approaches to scientific and healthcare challenges.
-
+<td align="center" width="33%">
+<br/>
+<img src="https://img.icons8.com/nolan/96/artificial-intelligence.png" width="65"/>
+<h3>Artificial Intelligence</h3>
+Exploring intelligent systems and AI-driven solutions.
+<br/><br/>
 </td>
-<td align="center" width="50%">
-
-### ◈ DATA SCIENCE
-
-Discovering patterns, extracting insights, and transforming data into meaningful decisions.
-
+<td align="center" width="33%">
+<br/>
+<img src="https://img.icons8.com/nolan/96/combo-chart.png" width="65"/>
+<h3>Data Science</h3>
+Discovering patterns and transforming data into insights.
+<br/><br/>
 </td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### ◈ COMPUTATIONAL BIOLOGY
-
-Applying computational approaches to understand biological systems and scientific problems.
-
-</td>
-<td align="center" width="50%">
-
-### ◈ HEALTHCARE TECHNOLOGY
-
-Exploring intelligent healthcare solutions, digital health, and technology-assisted monitoring.
-
+<td align="center" width="33%">
+<br/>
+<img src="https://img.icons8.com/nolan/96/brain.png" width="65"/>
+<h3>Computational Biology</h3>
+Applying computational methods to biological challenges.
+<br/><br/>
 </td>
 </tr>
 <tr>
-<td align="center" width="50%">
-
-### ◈ BIOINFORMATICS
-
-Connecting biological information with computational methods for research and discovery.
-
+<td align="center">
+<br/>
+<img src="https://img.icons8.com/nolan/96/medical-doctor.png" width="65"/>
+<h3>Healthcare AI</h3>
+Exploring intelligent digital healthcare solutions.
+<br/><br/>
 </td>
-<td align="center" width="50%">
-
-### ◈ SCIENTIFIC DATA SCIENCE
-
-Exploring data-driven approaches for biological and healthcare research.
-
+<td align="center">
+<br/>
+<img src="https://img.icons8.com/nolan/96/dna-helix.png" width="65"/>
+<h3>Bioinformatics</h3>
+Connecting biological information with computation.
+<br/><br/>
+</td>
+<td align="center">
+<br/>
+<img src="https://img.icons8.com/nolan/96/analytics.png" width="65"/>
+<h3>Scientific Data Science</h3>
+Exploring data-driven scientific discoveries.
+<br/><br/>
 </td>
 </tr>
 </table>
@@ -98,137 +97,137 @@ Exploring data-driven approaches for biological and healthcare research.
 
 ---
 
-<h2 align="center">03 &nbsp; PROJECTS & INNOVATIONS</h2>
-
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-BIOMEDICAL_TECHNOLOGY-102D55?style=for-the-badge&labelColor=061426"/>
+## ◈ PROJECTS & INNOVATIONS
+
+*Ideas, exploration, and technology-driven solutions.*
 
 </div>
 
-### 🩺 Smartphone-Enabled Wearable Device for Early Detection of Cystic Fibrosis
+<!-- PROJECT 01 -->
 
-A biomedical technology initiative exploring a smartphone-enabled wearable solution to support early identification of potential Cystic Fibrosis indicators through physiological monitoring and technology-assisted data analysis.
+<div align="center">
 
-**Project direction**
+### 01 | SMART HEALTHCARE INNOVATION
+
+<img src="assets/cystic-fibrosis.gif" width="90%" alt="Smartphone-enabled wearable healthcare project animation"/>
+
+# 🩺 Smartphone-Enabled Wearable Device for Early Detection of Cystic Fibrosis
+
+</div>
+
+Exploring a smartphone-enabled wearable healthcare solution designed to support early identification of potential Cystic Fibrosis indicators through physiological monitoring and technology-assisted data analysis.
+
+**Project highlights**
 
 - Wearable-based physiological monitoring.
 - Sensor-integrated healthcare technology.
-- Smartphone-enabled data collection and visualization.
-- Exploring data-driven approaches for early detection support.
+- Smartphone connectivity and data visualization.
+- Exploring technology-assisted early detection support.
+
+<p align="center">
+<img src="https://img.shields.io/badge/WEARABLE_TECHNOLOGY-102D55?style=flat-square"/>
+<img src="https://img.shields.io/badge/DIGITAL_HEALTH-102D55?style=flat-square"/>
+<img src="https://img.shields.io/badge/HEALTHCARE_INNOVATION-102D55?style=flat-square"/>
+</p>
+
+---
+
+<!-- PROJECT 02 -->
 
 <div align="center">
-<img src="https://img.shields.io/badge/WEARABLE_TECHNOLOGY-0B1F3A?style=flat-square&color=102D55"/>
-<img src="https://img.shields.io/badge/DIGITAL_HEALTH-0B1F3A?style=flat-square&color=102D55"/>
-<img src="https://img.shields.io/badge/BIOMEDICAL_INNOVATION-0B1F3A?style=flat-square&color=102D55"/>
-</div>
 
-<br/>
+### 02 | COMPUTATIONAL & BIOLOGICAL DATA EXPLORATION
 
-<div align="center">
+<img src="assets/dataorbit.gif" width="90%" alt="DataOrbit animated biological data exploration project"/>
 
-<img src="https://img.shields.io/badge/02-BIOINFORMATICS-102D55?style=for-the-badge&labelColor=061426"/>
+# 🧬 DataOrbit – Biological Data Exploration Platform
 
 </div>
 
-### 🧬 DataOrbit – Biological Data Exploration Platform
+An interactive biological data exploration concept designed to connect diseases, genes, targets, pathways, and drugs through an interconnected biological knowledge trail.
 
-An interactive biological data exploration concept that connects diseases, genes, targets, pathways, and drugs through an interconnected biological knowledge trail.
+**Project highlights**
 
-**Project direction**
-
-- Exploring interconnected biological information.
-- Connecting biological entities through an interactive workflow.
+- Exploration of interconnected biological entities.
+- Interactive biological knowledge trails.
 - AI-assisted research exploration.
-- Supporting data-driven biological interpretation.
+- Data-driven biological interpretation.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/4TH_PLACE-BIONODE_'26-1264AB?style=for-the-badge"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/03-HEALTHCARE_AI-102D55?style=for-the-badge&labelColor=061426"/>
-
-</div>
-
-### 🤖 MedTwin AI – Intelligent Healthcare Solution
-
-An AI-driven healthcare concept focused on medication management and health monitoring for different user groups, including pregnant women, children, and elderly individuals.
-
-**Project direction**
-
-- Technology-assisted medication management.
-- Intelligent healthcare assistance.
-- Patient-focused monitoring.
-- Exploring AI applications in digital health.
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/3RD_PLACE-DCE_STARTUP_NEXUS-1264AB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🏆_4TH_PLACE-BIONODE_'26-1264AB?style=for-the-badge"/>
 
 </div>
 
 ---
 
-<h2 align="center">04 &nbsp; MY DIRECTION</h2>
+<!-- PROJECT 03 -->
 
 <div align="center">
 
-<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:061426,50:102D55,100:168BFF&height=3&section=header"/>
+### 03 | ARTIFICIAL INTELLIGENCE IN HEALTHCARE
 
-### FROM BIOLOGY TO COMPUTATIONAL INNOVATION
+<img src="assets/medtwin-ai.gif" width="90%" alt="MedTwin AI animated healthcare project"/>
 
-<br/>
-
-**BIOLOGICAL UNDERSTANDING**
-
-⬇
-
-**COMPUTATIONAL THINKING**
-
-⬇
-
-**ARTIFICIAL INTELLIGENCE & DATA SCIENCE**
-
-⬇
-
-**SCIENTIFIC & HEALTHCARE SOLUTIONS**
-
-<br/>
-
-<img width="90%" src="https://capsule-render.vercel.app/api?type=rect&color=0:168BFF,50:102D55,100:061426&height=3&section=footer"/>
+# 🤖 MedTwin AI – Intelligent Healthcare Solution
 
 </div>
 
-My long-term ambition is to establish myself in a **computational career within the Life Sciences and Healthcare domain**, contributing to AI-driven research, scientific data analysis, and intelligent healthcare innovation.
+An AI-driven healthcare concept focused on medication management and technology-assisted health monitoring for pregnant women, children, and elderly individuals.
 
----
+**Project highlights**
 
-<h2 align="center">05 &nbsp; LET'S CONNECT</h2>
+- Intelligent medication management.
+- Digital healthcare assistance.
+- Patient-focused health monitoring.
+- Technology-enabled healthcare solutions.
 
 <div align="center">
 
-Interested in computational research, healthcare innovation, AI applications, and collaborative projects.
+<img src="https://img.shields.io/badge/🏆_3RD_PLACE-DCE_STARTUP_NEXUS-1264AB?style=for-the-badge"/>
 
-<br/><br/>
+</div>
+
+---
+
+<div align="center">
+
+## ◈ THE ROAD AHEAD
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2200&pause=800&color=4DA6FF&center=true&vCenter=true&width=650&lines=Explore+New+Possibilities;Discover+Patterns+in+Data;Develop+Intelligent+Solutions;Create+Meaningful+Impact" />
+
+<br/>
+
+**EXPLORE → ANALYZE → INNOVATE → IMPACT**
+
+</div>
+
+My long-term ambition is to establish myself in a computational career within the healthcare and scientific data domains, contributing to intelligent research, data-driven discoveries, and innovative technological solutions.
+
+---
+
+<div align="center">
+
+## ◈ LET'S CONNECT
+
+*Always open to learning, exploring new ideas, and meaningful collaborations.*
+
+<br/>
 
 <a href="https://github.com/janani-bt">
-<img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-0B1F3A?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/GITHUB-071A33?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=4DA6FF"/>
+<a href="YOUR_LINKEDIN_PROFILE_URL">
+<img src="https://img.shields.io/badge/LINKEDIN-071A33?style=for-the-badge&logo=linkedin&logoColor=4DA6FF"/>
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:168BFF,50:102D55,100:061426&height=120&section=footer&text=THINK%20BEYOND%20BIOLOGY.&fontSize=23&fontColor=FFFFFF&fontAlignY=65"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:168BFF,40:102D55,100:020817&height=140&section=footer&animation=fadeIn"/>
 
-**Driven by Curiosity. Powered by Intelligence. Focused on Impact.**
+### "Driven by Curiosity. Powered by Intelligence. Focused on Impact."
 
 </div>
