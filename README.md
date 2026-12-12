@@ -1,64 +1,96 @@
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:050B1A,45:092B63,100:087DDB&height=220&section=header&text=JANANI%20SANKARAN&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=BIOTECHNOLOGY%20%7C%20AI%20%7C%20DATA%20SCIENCE&descSize=16&descAlignY=60&animation=fadeIn)
+<div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Exploring+the+Future+of+Healthcare+AI;Biotechnology+%C3%97+Technology;Turning+Data+into+Meaningful+Insights;Building+and+Learning)
+# JANANI SANKARAN
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/janani-sankaran-ba7321381/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github)](https://github.com/janani-bt)
+### Biotechnology Undergraduate | Healthcare AI | Computational Biology | Data Science
 
----
+<p>
+  <img src="https://img.shields.io/badge/BIOTECHNOLOGY-0B1F3A?style=for-the-badge&logo=atom&logoColor=00BFFF" />
+  <img src="https://img.shields.io/badge/HEALTHCARE_AI-0B1F3A?style=for-the-badge&logo=googlehealth&logoColor=00BFFF" />
+  <img src="https://img.shields.io/badge/DATA_SCIENCE-0B1F3A?style=for-the-badge&logo=databricks&logoColor=00BFFF" />
+</p>
 
-## 👋 About Me
+*Bridging Biological Sciences and Technology to Explore Intelligent Healthcare Solutions.*
 
-I'm **Janani**, a Biotechnology undergraduate passionate about the intersection of **Artificial Intelligence, Data Science and Life Sciences**.
-
-I enjoy exploring how computational approaches and data-driven technologies can contribute to innovative healthcare solutions.
-
-- 🧬 Interested in Computational Biology and Bioinformatics.
-- 🤖 Exploring AI applications in Healthcare.
-- 📊 Passionate about Data Analytics and Scientific Data Science.
-- 💻 Developing my programming and problem-solving skills.
+</div>
 
 ---
 
-## ⚡ Tech Stack & Interests
+## 👩‍💻 About Me
 
-### Programming & Tools
+I am a second-year **B.Tech Biotechnology student** passionate about exploring the intersection of biology, artificial intelligence, and data science.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+My interests lie in applying computational approaches and analytical thinking to biological and healthcare challenges.
 
-### Domains
-
-![Healthcare AI](https://img.shields.io/badge/Healthcare_AI-0B3D91?style=for-the-badge)
-![Data Science](https://img.shields.io/badge/Data_Science-075985?style=for-the-badge)
-![Bioinformatics](https://img.shields.io/badge/Bioinformatics-164E9B?style=for-the-badge)
-![Computational Biology](https://img.shields.io/badge/Computational_Biology-123B69?style=for-the-badge)
+- 🔬 Exploring Computational Biology and Bioinformatics.
+- 🧠 Developing an understanding of AI applications in Healthcare.
+- 📊 Interested in Biological Data Analysis and Scientific Data Science.
+- 💻 Strengthening programming and problem-solving skills.
+- 🚀 Building technology-driven solutions for real-world healthcare challenges.
 
 ---
 
-## 🚀 What I'm Building
+## 🛠️ Technical Skills
 
-[![Explore Projects](https://img.shields.io/badge/Explore_My_Projects-168BFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/janani-bt?tab=repositories)
-
-**MedTwin AI** · Healthcare Technology
-
-**DataOrbit** · Biological Data Exploration
-
----
-
-## 📊 GitHub Overview
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=janani-bt&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=janani-bt&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=E2E8F0)
+| Domain | Technologies & Areas |
+|---|---|
+| Programming | Python, C |
+| Biological Sciences | Biotechnology, Bioinformatics |
+| Data & Analytics | Data Analysis, Data Science |
+| Emerging Technologies | AI in Healthcare, Computational Biology |
+| Tools | Git, GitHub, VS Code |
 
 ---
 
-### ✨ LEARN • EXPLORE • INNOVATE
+## 🚀 Projects & Innovations
 
-*Building a future where Biology meets Technology.*
+### 🩺 Smartphone-Enabled Wearable Device for Early Detection of Cystic Fibrosis
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:087DDB,50:092B63,100:050B1A&height=120&section=footer)
+Exploring a smartphone-enabled wearable healthcare solution aimed at supporting the early detection of Cystic Fibrosis through technology-assisted physiological monitoring.
+
+**Focus:** Biomedical Technology · Wearable Devices · Healthcare Innovation
+
+### 🧬 DataOrbit – Biological Data Exploration Platform
+
+A biological data exploration concept designed to connect biological entities such as diseases, genes, targets, pathways, and drugs through an interactive biological knowledge trail.
+
+**Focus:** Bioinformatics · Biological Data Analysis · AI-assisted Research
+
+<sub>🏆 4th Place – BIONODE '26</sub>
+
+### 🤖 MedTwin AI – Intelligent Healthcare Solution
+
+An AI-driven healthcare concept focused on supporting medication management and healthcare monitoring for different user groups.
+
+**Focus:** Healthcare AI · Digital Health · Intelligent Monitoring
+
+<sub>🏆 3rd Place – DCE Startup Nexus</sub>
+
+---
+
+## 🌱 Currently Exploring
+
+- Python Programming and Problem Solving
+- Data Analysis and Statistical Foundations
+- Computational Biology and Bioinformatics
+- Artificial Intelligence in Healthcare
+- Scientific Data Science
+
+---
+
+## 🎯 My Vision
+
+To develop strong interdisciplinary expertise in Biotechnology, Computational Biology, Artificial Intelligence, and Data Science, and contribute to building meaningful technology-driven solutions for healthcare and scientific research.
+
+---
+
+<div align="center">
+
+### CONNECT • LEARN • INNOVATE
+
+**Turning Biological Challenges into Technology-Driven Possibilities.**
+
+<img src="https://img.shields.io/badge/OPEN_TO-LEARNING_&_COLLABORATION-0B1F3A?style=for-the-badge&labelColor=061426" />
+
+</div>
